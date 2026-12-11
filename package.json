@@ -1,1 +1,0 @@
-{"name":"battle-royale-multiplayer","version":"2.0.0","private":true,"description":"Servidor multiplayer em tempo real para Battle Royale 3D","main":"server.js","scripts":{"start":"node server.js"},"engines":{"node":">=18"},"dependencies":{"express":"^4.21.2","socket.io":"^4.8.1"}}
